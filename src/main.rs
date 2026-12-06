@@ -1,7 +1,5 @@
 mod day1;
 
 fn main() {
-    println!("Hello, world!");
-
-    day1::hello();
+    day1::run(include_str!("day1_input.txt"));
 }
