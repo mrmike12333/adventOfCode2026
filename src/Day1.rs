@@ -37,7 +37,7 @@ pub fn run(input: &str){
         if !id_exists {
             let new_id = ContainerCount{
                 id: id,
-                count: 0
+                count: 1 
             };
 
             println!("Adding id: {id}");
@@ -46,7 +46,10 @@ pub fn run(input: &str){
         }
     }
 
-    container_dist.sort_by(|a, b| b.count.cmp(&a.count));
+    // Day 1 part 1:
+    // container_dist.sort_by(|a, b| b.count.cmp(&a.count));
+    // Day 1 part 2:
+    container_dist.sort_by(|a, b| a.count.cmp(&b.count));
 
     for container in &container_dist{
         println!("id: {0}, count: {1}", container.id, container.count);
