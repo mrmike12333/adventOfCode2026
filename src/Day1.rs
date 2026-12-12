@@ -27,9 +27,6 @@ pub fn run(input: &str){
 
                 // iterate count
                 dist.count += 1;
-
-                println!("Iterating {0} to count {1}", dist.id, dist.count);
-
                 break;
             } 
         }
@@ -40,8 +37,6 @@ pub fn run(input: &str){
                 count: 1 
             };
 
-            println!("Adding id: {id}");
-
             container_dist.push(new_id);
         }
     }
@@ -51,9 +46,9 @@ pub fn run(input: &str){
     // Day 1 part 2:
     container_dist.sort_by(|a, b| a.count.cmp(&b.count));
 
-    for container in &container_dist{
-        println!("id: {0}, count: {1}", container.id, container.count);
-    }
+    // for container in &container_dist{
+    //     println!("id: {0}, count: {1}", container.id, container.count);
+    // }
 
     let result = container_dist[0].id * container_dist[1].id * container_dist[2].id;
 

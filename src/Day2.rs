@@ -18,14 +18,10 @@ pub fn run(input: &str)
             let buffer_pos = {buffer_index += 1; buffer_index} % NUM_CHARS;
             let char_in_buffer = BUFFER[buffer_pos];
 
-            //println!("input char = {0}, buffer position = {1}, char = {2}", i, buffer_pos, char_in_buffer);
-
             length += 1;
-            //println!("Iterating length {0}", length);
 
             if i == char_in_buffer
             {
-                //println!("Found {0} in {1}", i, char_in_buffer);
                 break;
             }
         }
